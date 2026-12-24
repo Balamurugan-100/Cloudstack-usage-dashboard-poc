@@ -1,0 +1,11 @@
+[project]
+name = "cloudstack-usage-backend"
+version = "0.1.0"
+description = "Local CloudStack usage dashboard API"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "python-dotenv",
+  "requests",
+  "uvicorn[standard]",
+]
